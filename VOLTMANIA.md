@@ -87,3 +87,44 @@ Hasta 6 canales de recepción simultáneos
 ### ⚠️ IMPORTANTE:
 El módulo funciona a 3.3V, si se conecta a 5V puede dañarse.
 Se recomienda usar un capacitor de 10µF a 100µF entre VCC y GND para evitar fallos por ruido eléctrico.
+
+# MODULO DE VOZ SEN0539
+### El SEN0539 es un módulo de reconocimiento de voz offline fabricado por DFRobot.
+
+### Permite controlar proyectos electrónicos mediante comandos de voz sin necesidad de conexión a internet, lo que lo hace ideal para sistemas autónomos como mi coche controlado por radio frecuencia.
+![alt](url) 
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/f31d061c-06a9-4564-b6df-5f2f9ff6ccc7" />
+## ¿ QUE HACE ESTE MÓDULO ?
+### El SEN0539:
+
+###  Reconoce comandos de voz previamente definidos
+
+ Procesa la voz internamente (no necesita WiFi)
+
+ Envía el resultado al microcontrolador (por I2C o UART)
+
+ Funciona con 3.3V – 5V
+
+### Es capaz de reconocer decenas de comandos configurables, como por ejemplo:
+
+"Avanzar"
+
+"Retroceder"
+
+"Izquierda"
+
+"Derecha"
+
+"Detener"
+
+## ⚙️ Características principales
+
+Reconocimiento de voz offline
+
+Compatible con Arduino, ESP32 y otros microcontroladores
+
+Comunicación por I2C o UART
+
+Bajo consumo energético
+
+Alta precisión en ambientes con poco ruido
