@@ -128,3 +128,13 @@ Comunicación por I2C o UART
 Bajo consumo energético
 
 Alta precisión en ambientes con poco ruido
+
+# DISEÑO PCBS
+## Diseño de placa coche
+![alt](url)
+<img width="386" height="297" alt="image" src="https://github.com/user-attachments/assets/7df32f02-5601-4bfe-8853-b48fe951630f" />
+
+## Diseño de placa mando 
+![alt](url)
+<img width="415" height="302" alt="image" src="https://github.com/user-attachments/assets/11cc01e3-c03a-46cc-96b8-2317d4ccc4c4" />
+
