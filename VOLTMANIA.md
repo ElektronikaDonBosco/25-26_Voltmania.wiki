@@ -55,7 +55,7 @@ En el coche RC:
 ### El NRF24L01 es un módulo transceptor de radio frecuencia que trabaja en la banda de 2.4 GHz. Se utiliza para comunicación inalámbrica entre microcontroladores, en nuestro poryecto dos placas de arduino Nano.
 
 En este proyecto del coche controlado por radio frecuencia y comandos de voz, este módulo permite enviar las órdenes desde el control (emisor) hacia el coche (receptor) sin necesidad de cables.
-## ¿ Cómo funciona el m'odulo NFR24L01 ?
+## ¿ Cómo funciona el módulo NFR24L01 ?
 ### Este modulo es un transceptor, es decir puede trasmitir y recibir datos.
 Funciona mediante comunicación SPI (Serial Peripheral Interface) y puede alcanzar distancias aproximadas de:
 
